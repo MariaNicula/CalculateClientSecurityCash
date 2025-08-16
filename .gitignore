@@ -1,0 +1,35 @@
+# UiPath specific generated files and folders
+.objects/
+.local/
+.settings/
+.uitmp/
+logs/
+
+# NuGet and packages (can be restored from project.json)
+.nuget/
+packages/
+
+# Build output
+bin/
+obj/
+
+# Temporary and cache files
+*.tmp
+*.temp
+*.log
+*.cache
+
+# Backup and swap files
+*.bak
+*.swp
+*.swo
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE/editor configs (if used alongside)
+.vscode/
+.idea/
+*.user
